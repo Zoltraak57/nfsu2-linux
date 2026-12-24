@@ -9,6 +9,7 @@
 [![Window & Input: SDL3](https://img.shields.io/badge/Host-SDL3-blue.svg)](https://libsdl.org)
 [![Recomp: XboxXBE-Recomp](https://img.shields.io/badge/Recomp-XboxXBE--Recomp-green.svg)](https://github.com/TGP482/XboxXBE-Recomp)
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
+[![Listed on PlayPorted](https://playported.com/badge.svg)](https://playported.com/ports/4401-need-for-speed-underground-2/)
 
 Native Linux desktop build, `.deb`, AppImage and Arch package of **Need for Speed: Underground 2** (2004 original Xbox USA release). Maintained by [Zola Maulana (@Zoltraak57)](https://github.com/Zoltraak57), based on [PotatoRecomp's Underground-2-Android](https://github.com/PotatoRecomp/Underground-2-Android), [RanggaCasper's Android host projects](https://github.com/RanggaCasper), and [TGP482's XboxXBE-Recomp](https://github.com/TGP482/XboxXBE-Recomp).
 
