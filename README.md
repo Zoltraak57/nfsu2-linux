@@ -80,7 +80,7 @@ The packages need a Vulkan 1.1 driver and the Vulkan loader (`libvulkan1` on Deb
 
 ---
 
-## 🎮 Controls
+## Controls
 
 Driving defaults to **WASD** for steering and throttle, **Space/K** for A, **L** for B, **J** for X, **I** for Y, **Q/E** for the triggers, **O/U** for black/white, **Enter/Escape** for START, **Backspace/Tab** for BACK, **C/V** for the thumb buttons, **T/F/G/H** or the numpad for the camera, and the **arrow keys** for the d-pad. Standard SDL3 controllers are detected automatically, including rumble.
 
