@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Need for Speed: Underground 2
+Comment=Unofficial native Linux port of the Xbox version
+Exec=nfsu2-linux
+Icon=nfsu2-linux
+Terminal=false
+Categories=Game;ArcadeGame;
+StartupNotify=true
