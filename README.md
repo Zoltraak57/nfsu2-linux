@@ -20,9 +20,6 @@ The Android sources remain in the repository so upstream changes are easy to tak
 > [!IMPORTANT]
 > This repository contains no game assets. You must provide your own legally acquired USA Xbox disc image (`.iso` or `.xiso`). Supported `default.xbe` SHA-1: `428b5a70b9400f19cc5be7679db6c72a6f80a1c9`.
 
-> [!WARNING]
-> The port is work in progress. Game-side issues shared with the Android version may still exist.
-
 ---
 
 ## 📸 Screenshots
