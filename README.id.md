@@ -63,11 +63,13 @@ Taruh ISO di sebelah `PKGBUILD`, lalu build dan pasang paket lokalnya:
 makepkg -si
 ```
 
-Launcher mencari file ISO di `$XDG_DATA_HOME/underground2`, folder aktif, `~/Downloads`, `~/Games`, `~/Desktop`, `~/Documents`, `~/iso`, home, media yang di-mount, dan `/mnt/*` (ditambah folder AppImage), lalu menautkannya ke `$XDG_DATA_HOME/underground2/iso` dan menjalankan game. Untuk memilih file secara eksplisit:
+Launcher membuka dialog pemilih file saat pertama kali dijalankan supaya kamu bisa memilih file ISO Xbox USA milikmu sendiri (`.iso` atau `.xiso`); launcher tidak akan memilih file ISO game lain secara otomatis. Pilihanmu ditautkan ke `$XDG_DATA_HOME/underground2/iso` dan dipakai lagi saat peluncuran berikutnya. Dialog pemilih memakai `zenity` atau `kdialog`, atau bisa lewat terminal. Untuk memilih file tanpa dialog:
 
 ```bash
 NFSU2_ISO=/path/ke/game.iso nfsu2-linux
 ```
+
+Untuk mengganti pilihan yang tersimpan nanti, jalankan lagi dengan `NFSU2_ISO` atau hapus `$XDG_DATA_HOME/underground2/iso/.selected-iso`.
 
 Kalau mau pakai file game hasil ekstrak, taruh `default.xbe` dan folder `NFSUNDER` di `$XDG_DATA_HOME/underground2` (biasanya `~/.local/share/underground2`). Kalau file game tidak ditemukan, program akan menampilkan lokasi yang diharapkan.
 
