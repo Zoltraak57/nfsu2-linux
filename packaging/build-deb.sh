@@ -62,8 +62,9 @@ Homepage: https://github.com/Zoltraak57/nfsu2-linux
 Description: unofficial native Linux x86-64 port of Need for Speed: Underground 2 (Xbox)
  Native port built from the Xbox USA disc with XboxXBE-Recomp, using Vulkan
  and SDL3. This package contains no game data or disc image. Put your own
- default.xbe and NFSUNDER folder from the USA disc, or its .iso, in
- ~/.local/share/underground2; the launcher also searches common folders.
+ default.xbe and NFSUNDER folder from the USA disc in
+ ~/.local/share/underground2, or choose the disc's .iso/.xiso in the
+ launcher's file picker on first start.
 EOF
 
 mkdir -p dist

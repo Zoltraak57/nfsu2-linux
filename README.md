@@ -60,11 +60,13 @@ Put the disc image beside the `PKGBUILD`, then build and install the local packa
 makepkg -si
 ```
 
-The launcher searches for your disc image in `$XDG_DATA_HOME/underground2`, the current folder, `~/Downloads`, `~/Games`, `~/Desktop`, `~/Documents`, `~/iso`, home, mounted media and `/mnt/*` (plus the AppImage's folder), then links it into `$XDG_DATA_HOME/underground2/iso` and starts the game. To select a file explicitly:
+The launcher opens a file picker on first start so you can choose your own USA Xbox disc image (`.iso` or `.xiso`); it never auto-selects ISO files from other games. Your choice is linked into `$XDG_DATA_HOME/underground2/iso` and reused on later launches. The picker uses `zenity` or `kdialog`, or prompts in a terminal. To choose a file without the picker:
 
 ```bash
 NFSU2_ISO=/path/to/game.iso nfsu2-linux
 ```
+
+To change the saved choice later, run with `NFSU2_ISO` again or delete `$XDG_DATA_HOME/underground2/iso/.selected-iso`.
 
 To use extracted game files instead, put `default.xbe` and the `NFSUNDER` folder in `$XDG_DATA_HOME/underground2` (normally `~/.local/share/underground2`). If the game files are missing, the program shows where it expects them.
 
