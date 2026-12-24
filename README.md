@@ -147,6 +147,7 @@ When reporting a problem, include `underground2.log` from `$XDG_STATE_HOME/under
 * **Upstream Android Port**: [PotatoRecomp/Underground-2-Android](https://github.com/PotatoRecomp/Underground-2-Android)
 * **Original Android Hosts**: [MostWanted-Android](https://github.com/RanggaCasper/MostWanted-Android), [Black-Android](https://github.com/RanggaCasper/Black-Android) and [ShaolinMonks-Android](https://github.com/RanggaCasper/ShaolinMonks-Android) by RanggaCasper
 * **Xbox Static Recompiler**: [TGP482/XboxXBE-Recomp](https://github.com/TGP482/XboxXBE-Recomp)
+* **Inspiration Port**: [Katon17/nfsmw-linux](https://github.com/Katon17/nfsmw-linux)
 * **Button Design**: [bagasromadon](https://github.com/bagasromadon)
 * **Cheats**: [imamjoestar87-glitch](https://github.com/imamjoestar87-glitch) (GHOST CARS and MAX DRIFT POINTS)
 * **Libraries**: [SDL](https://github.com/libsdl-org/SDL), [glslang](https://github.com/KhronosGroup/glslang), [toml++](https://github.com/marzer/tomlplusplus) and [Dear ImGui](https://github.com/ocornut/imgui)
