@@ -1,0 +1,12 @@
+#!/bin/sh
+# AppImage entry point: starts the launcher in the mounted AppDir.
+set -eu
+if [ -z "${APPDIR:-}" ]; then
+    APPDIR=$(CDPATH= cd -- "$(dirname -- "$(readlink -f "$0")")" && pwd)
+    export APPDIR
+fi
+if [ -n "${APPIMAGE:-}" ]; then
+    NFSU2_APPIMAGE_DIR=$(CDPATH= cd -- "$(dirname -- "$APPIMAGE")" && pwd)
+    export NFSU2_APPIMAGE_DIR
+fi
+exec "$APPDIR/usr/bin/nfsu2-linux" "$@"

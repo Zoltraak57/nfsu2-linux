@@ -1,0 +1,43 @@
+name: Linux CI
+
+on:
+  push:
+    branches: ["main", "linux-x86-64"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  linux:
+    runs-on: ubuntu-latest
+    container: archlinux:latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Install build tools
+        run: pacman -Syu --noconfirm --needed base-devel clang lld cmake ninja git pkgconf python
+
+      - name: Build recompiler tools
+        run: |
+          cmake -S tools -B out/build/linux-tools -G Ninja -DCMAKE_BUILD_TYPE=Release \
+            -DCMAKE_C_COMPILER=clang -DCMAKE_CXX_COMPILER=clang++
+          cmake --build out/build/linux-tools
+
+      - name: Run Linux host tests
+        run: tests/run.sh
+
+      - name: Validate PKGBUILD syntax
+        run: bash -n PKGBUILD
+
+      - name: Reject game data and generated output
+        run: |
+          if git ls-files | grep -E '(^|/)(default\.xbe(\.enc)?|.*\.(iso|xiso|nkit\.iso)|generated/|assets/|iso/|out/|hdd/)'; then
+            echo "Game data or generated game output is tracked in git" >&2
+            exit 1
+          fi
