@@ -22,7 +22,7 @@ The Android sources remain in the repository so upstream changes are easy to tak
 
 ---
 
-## 📸 Screenshots
+## Screenshots
 
 | Free Roam with FPS Counter | Main Menu |
 |:---:|:---:|
@@ -34,7 +34,7 @@ The Android sources remain in the repository so upstream changes are easy to tak
 
 ---
 
-## 🎮 Installation
+## Installation
 
 Prebuilt packages are available on the [GitHub Releases](https://github.com/Zoltraak57/nfsu2-linux/releases) page. You still need your own USA Xbox game ISO; the packages contain no game data or disc image.
 
@@ -72,7 +72,7 @@ To use extracted game files instead, put `default.xbe` and the `NFSUNDER` folder
 
 ---
 
-## 📊 Performance & Hardware
+## Performance & Hardware
 
 Built and smoke-tested on CachyOS x86-64 with an Intel HD Graphics 400 (BSW) using Mesa Vulkan 1.2.363. The game boots to the title screen and intro FMV; full gameplay validation on CachyOS is still in progress. The screenshots above were captured on this machine (36–112 FPS depending on the scene).
 
@@ -90,7 +90,7 @@ Touch controls remain available for Linux touchscreens; tilt steering requires a
 
 ---
 
-## 🛠️ Building from Source
+## Building from Source
 
 Install Clang, CMake, Ninja, Git, pkg-config, Python, Vulkan headers/loader and SDL3 (CMake can fetch and build SDL3 when the system does not provide it). Put your USA Xbox ISO in `iso/` or `assets/`, then build:
 
@@ -116,7 +116,7 @@ This writes `dist/nfsu2-linux_0.1.0_amd64.deb` and `dist/nfsu2-linux-0.1.0-x86_6
 
 ---
 
-## 📁 File Locations
+## File Locations
 
 Without a `portable` file beside the executable, the game follows the XDG base directories:
 
@@ -131,17 +131,17 @@ For portable mode, create an empty file named `portable` beside the executable. 
 
 ---
 
-## ⭐ Support
+## Support
 
-* ⭐ **GitHub Star**: [Zoltraak57/nfsu2-linux](https://github.com/Zoltraak57/nfsu2-linux)
-* 🐞 **Issues**: [GitHub Issues](https://github.com/Zoltraak57/nfsu2-linux/issues)
-* 📦 **Releases**: [GitHub Releases](https://github.com/Zoltraak57/nfsu2-linux/releases)
+* **GitHub Star**: [Zoltraak57/nfsu2-linux](https://github.com/Zoltraak57/nfsu2-linux)
+* **Issues**: [GitHub Issues](https://github.com/Zoltraak57/nfsu2-linux/issues)
+* **Releases**: [GitHub Releases](https://github.com/Zoltraak57/nfsu2-linux/releases)
 
 When reporting a problem, include `underground2.log` from `$XDG_STATE_HOME/underground2` (or `logs/` beside the executable in portable mode).
 
 ---
 
-## 📜 Credits & License
+## Credits & License
 
 * **Linux Port Maintainer**: [Zola Maulana (@Zoltraak57)](https://github.com/Zoltraak57)
 * **Upstream Android Port**: [PotatoRecomp/Underground-2-Android](https://github.com/PotatoRecomp/Underground-2-Android)
